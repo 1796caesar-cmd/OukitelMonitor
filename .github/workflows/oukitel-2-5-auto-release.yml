@@ -893,6 +893,9 @@ jobs:
           print('OukitelMonitor 2.15: top-to-bottom techno arcs + 5 themed backgrounds, 3 intensities')
           PY
 
+      - name: Apply 2.16 safe read-only station diagnostics
+        run: python3 scripts/update_216_safe_diagnostics.py
+
       - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
